@@ -1,0 +1,5 @@
+class,delegates,accounts_live,share_of_accounts,eth_sum,zero_balance_accounts,accounts_ge_0.001_eth
+other,6953,9493612,0.6593,286172.3,7481708,488623
+"bulk, 99%+ empty",79,2989669,0.2076,0.3,2987117,18
+poisoning (Magicians 30651 list),5,1210297,0.0840,2.3,1210221,9
+"verified name ""Poisoner""",3,707037,0.0491,1.0,644266,2

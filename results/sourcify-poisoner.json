@@ -1,0 +1,22 @@
+{
+ "0xe6b97aa1490c93c28a14d86c13c9dc9c950643ed": [
+  "match",
+  "Poisoner",
+  "Poisoner.sol:Poisoner"
+ ],
+ "0x66e9d4bc80c1d04d045573c2f4631342fe6fc87d": [
+  "match",
+  "Poisoner",
+  "Poisoner.sol:Poisoner"
+ ],
+ "0x3fc8c2b6e4ea901721aef251c67bc7c2591a1e1f": [
+  "match",
+  "Poisoner",
+  "Poisoner.sol:Poisoner"
+ ],
+ "0x9809dd13e6b6c25146ab9e1c7562e9efe19bc1a1": [
+  "match",
+  "Poisoner",
+  "Poisoner.sol:Poisoner"
+ ]
+}
