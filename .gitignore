@@ -1,0 +1,6 @@
+data/
+scan/census
+results/census-*.csv
+*DRAFT*.md
+.DS_Store
+__pycache__/
